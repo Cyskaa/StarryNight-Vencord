@@ -4,8 +4,7 @@
  * @version 1
  * @description Ciel nocturne bleu profond (degrade noir -> #142b44), etoiles naturelles sans repetition et 6 etoiles filantes diagonales fluides (base Neutron Nova).
  * @author Cyskaa
- * @source https://github.com/xcruxiex/themes
- * @website https://betterdiscord.app/theme/Neutron
+ * @website https://betterdiscord.app
  */
 /*
  $$$$$$\ $$$$$$$$\  $$$$$$\  $$$$$$$\  $$$$$$$\ $$\     $$\       $$\   $$\ $$$$$$\  $$$$$$\  $$\   $$\ $$$$$$$$\
@@ -18,9 +17,9 @@ $$\   $$ |  $$ |   $$ |  $$ |$$ |  $$ |$$ |  $$ |    $$ |         $$ |\$$$ |  $$
  \______/   \__|   \__|  \__|\__|  \__|\__|  \__|    \__|         \__|  \__|\______| \______/ \__|  \__|   \__|
 */
 @import url("https://xcruxiex.github.io/themes/themes-cores/neutron.css");
-@import url("https://xcruxiex.github.io/themes/core/badges.css");
-@import url("https://xcruxiex.github.io/themes/core/custom-font.css");
-@import url("https://xcruxiex.github.io/themes/core/hljs.css");
+@import url("https://github.com/Cyskaa/StarryNight-Vencord/blob/main/core/badges.css");
+@import url("https://github.com/Cyskaa/StarryNight-Vencord/blob/main/core/custom-font.css");
+@import url("https://github.com/Cyskaa/StarryNight-Vencord/blob/main/core/hljs.css");
 @import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
 
 :root {
