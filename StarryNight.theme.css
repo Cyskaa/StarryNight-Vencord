@@ -17,19 +17,16 @@ $$\   $$ |  $$ |   $$ |  $$ |$$ |  $$ |$$ |  $$ |    $$ |         $$ |\$$$ |  $$
 \$$$$$$  |  $$ |   $$ |  $$ |$$ |  $$ |$$ |  $$ |    $$ |         $$ | \$$ |$$$$$$\ \$$$$$$  |$$ |  $$ |   $$ |
  \______/   \__|   \__|  \__|\__|  \__|\__|  \__|    \__|         \__|  \__|\______| \______/ \__|  \__|   \__|
 */
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/01-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/02-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/03-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/04-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/05-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/06-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/07-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/08-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/09-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/10-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/11-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/12-styles.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/13-styles.css");
+/* Partie 1 sur 5 */
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/01-group.css");
+/* Partie 2 sur 5 */
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/02-group.css");
+/* Partie 3 sur 5 */
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/03-group.css");
+/* Partie 4 sur 5 */
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/04-group.css");
+/* Partie 5 sur 5 */
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/05-group.css");
 
 /* Compatibilité des surfaces Discord récentes */
 #app-mount :is([class^="sidebarList_"], [class^="privateChannels_"],
