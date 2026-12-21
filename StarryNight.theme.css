@@ -1,3 +1,11 @@
+/**
+ * @name StarryNight
+ * @author Cyskaa
+ * @version 1.0.0
+ * @description A customizable Discord theme featuring a starry night sky and animated shooting stars.
+ * @source https://github.com/Cyskaa/StarryNight-Vencord
+ * @updateUrl https://raw.githubusercontent.com/Cyskaa/StarryNight-Vencord/main/StarryNight.theme.css
+ */
 @import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@04f434dcac4c2aa4b123bd7f3c48be3796f5846d/starrynight-parts/01-group.css");
 @import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@04f434dcac4c2aa4b123bd7f3c48be3796f5846d/starrynight-parts/02-group.css");
 @import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@04f434dcac4c2aa4b123bd7f3c48be3796f5846d/starrynight-parts/03-group.css");
