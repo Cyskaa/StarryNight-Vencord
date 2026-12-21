@@ -1,4 +1,4 @@
- .toolbar_hPmUPu:before {
+.toolbar_hPmUPu:before {
     border-top-color: var(--backgroundColor) } 
 .active__05fbc,
 .hover_AFi54G:hover { background-color: var(--themeColor1);
@@ -83,16 +83,13 @@
 .contentColumnWide_jnk11m { padding: 60px 138px 80px } 
 .section-3FmfOT { padding: 12px 13px 0 12px } 
 .option__16eb0:after { background: 0 0 }
-/* User Profile */
 .outer_P1YEjQ{background-color: rgba(1, 1, 1, 0.6);}
 .secondary_F7qvhY:hover{background-color: var(--themeColor2);}
 .profile_s3DB6Y {background-color: rgba(1, 1, 1, 0.2);outline: none;}
 .root__KoJTP.root__KoJTP {border: 1px solid var(--themeColor1);} 
-/* User Popout */
 .user-profile-popout .inner_P1YEjQ{background-color: var(--backgroundColor);}
 .card_Bu4Al8{background-color: var(--backgroundColor);}
 .clickableContainer_Bu4Al8:hover>.card_Bu4Al8{background-color: var(--themeColor2);} 
-/* Popout */
 .menu_M3qk4j {background-color: var(--backgroundColor);}
 .menu_M3qk4j {border-color: var(--backgroundColor);}
 .menu_M3qk4j::before { content: ''; position: absolute;
@@ -280,16 +277,13 @@
 .lastSection-3_1yKt { padding-bottom: 22px !important; } 
 .theme-dark .message_LE5yVN {
     background-color: var(--backgroundColor); } 
-/* Server Boost */
 .guildHeader__30707 { background-color: rgba(0, 0, 0, .4); } 
 .guildSubscriptionSlots__5823d {
     background-color: rgba(0, 0, 0, .3); } 
 .guildSubscriptionSlot_b76fc6 {
     border-bottom: 1px solid rgba(0, 0, 0, .1); } 
-/* Reply Bar */
 .threadSuggestionBar_rE8-46 {
     background-color: var(--backgroundColor); } 
-/* Search */
 .searchBar_i16Ad0,
 .searchHeader_DAJqRF,
 .searchResult_N3Anbl {
@@ -385,7 +379,6 @@
 .container_9U6LUN { background: transparent; } 
 .theme-dark .panel_8eCwJY {
     background: var(--backgroundColor); border:none; } 
-/* Forum Post */
 .container_FrbQJp { background-color: var(--backgroundColor);
     border-radius: 0px; border-color: transparent; }
 .resizeHandle_FrbQJp {
