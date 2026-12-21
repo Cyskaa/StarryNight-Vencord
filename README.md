@@ -16,3 +16,8 @@ Make sure you have [Vencord](https://vencord.dev/) installed.
 7. **Save** the changes if needed.
 
  Enjoy your new StarryNight theme!
+
+
+## 2. Themes
+
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/f7b1e8bc-da83-4625-8402-024d709630df" />
