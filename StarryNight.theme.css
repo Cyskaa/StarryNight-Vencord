@@ -1,34 +1,9 @@
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@04f434dcac4c2aa4b123bd7f3c48be3796f5846d/starrynight-parts/01-group.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@04f434dcac4c2aa4b123bd7f3c48be3796f5846d/starrynight-parts/02-group.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@04f434dcac4c2aa4b123bd7f3c48be3796f5846d/starrynight-parts/03-group.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@04f434dcac4c2aa4b123bd7f3c48be3796f5846d/starrynight-parts/04-group.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@04f434dcac4c2aa4b123bd7f3c48be3796f5846d/starrynight-parts/05-group.css");
 
-/**
- * @name StarryNight
- * @version 1
- * @description Ciel nocturne bleu profond (degrade noir -> #142b44), etoiles naturelles sans repetition et 6 etoiles filantes diagonales fluides (base Neutron Nova).
- * @author Cyskaa
- * @source https://github.com/xcruxiex/themes
- * @website https://betterdiscord.app/theme/Neutron
- */
-/*
- $$$$$$\ $$$$$$$$\  $$$$$$\  $$$$$$$\  $$$$$$$\ $$\     $$\       $$\   $$\ $$$$$$\  $$$$$$\  $$\   $$\ $$$$$$$$\
-$$  __$$\\__$$  __|$$  __$$\ $$  __$$\ $$  __$$\\$$\   $$  |      $$$\  $$ |\_$$  _|$$  __$$\ $$ |  $$ |\__$$  __|
-$$ /  \__|  $$ |   $$ /  $$ |$$ |  $$ |$$ |  $$ |\$$\ $$  /       $$$$\ $$ |  $$ |  $$ /  \__|$$ |  $$ |   $$ |
-\$$$$$$\    $$ |   $$$$$$$$ |$$$$$$$  |$$$$$$$  | \$$$$  /        $$ $$\$$ |  $$ |  $$ |$$$$\ $$$$$$$$ |   $$ |
- \____$$\   $$ |   $$  __$$ |$$  __$$< $$  __$$<   \$$  /         $$ \$$$$ |  $$ |  $$ |\_$$ |$$  __$$ |   $$ |
-$$\   $$ |  $$ |   $$ |  $$ |$$ |  $$ |$$ |  $$ |    $$ |         $$ |\$$$ |  $$ |  $$ |  $$ | $$ | $$ |   $$ |
-\$$$$$$  |  $$ |   $$ |  $$ |$$ |  $$ |$$ |  $$ |    $$ |         $$ | \$$ |$$$$$$\ \$$$$$$  |$$ |  $$ |   $$ |
- \______/   \__|   \__|  \__|\__|  \__|\__|  \__|    \__|         \__|  \__|\______| \______/ \__|  \__|   \__|
-*/
-/* Partie 1 sur 5 */
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/01-group.css");
-/* Partie 2 sur 5 */
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/02-group.css");
-/* Partie 3 sur 5 */
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/03-group.css");
-/* Partie 4 sur 5 */
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/04-group.css");
-/* Partie 5 sur 5 */
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/05-group.css");
-
-/* Compatibilité des surfaces Discord récentes */
 #app-mount :is([class^="sidebarList_"], [class^="privateChannels_"],
   [class^="members_"], [class^="chatContent_"], [class^="messagesWrapper_"]),
 #app-mount :is([class^="sidebarList_"], [class^="privateChannels_"],
@@ -54,8 +29,8 @@ $$\   $$ |  $$ |   $$ |  $$ |$$ |  $$ |$$ |  $$ |    $$ |         $$ |\$$$ |  $$
 
 
 :root {
-  --themeColor1: rgb(118, 174, 228);       /* Couleur d'accent principale */
-  --themeColor2: rgb(74, 124, 178);        /* Couleur d'accent secondaire */
+  --themeColor1: rgb(118, 174, 228);       
+  --themeColor2: rgb(74, 124, 178);        
 
   --customFont: 'Quicksand', monospace;
 
@@ -88,8 +63,6 @@ $$\   $$ |  $$ |   $$ |  $$ |$$ |  $$ |$$ |  $$ |    $$ |         $$ |\$$$ |  $$
 
   --meteorRgb: 242, 246, 250;
   --meteorHaloRgb: 185, 198, 212;
-  /* Angle (-45deg), opacite (0.96) et vitesses sont litteraux dans @keyframes / animation
-     pour rester 100% composables GPU (zero rollback, zero saccade). */
 }
 
 html {
