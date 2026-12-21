@@ -1,0 +1,408 @@
+
+.header_6bgemo,
+.messageGroupWrapper_6bgemo,
+.secondary__45d4f:hover {
+    background-color: var(--backgroundColor) !important
+}
+
+.messageGroupWrapper_6bgemo {
+    border-color: var(--backgroundColor)
+}
+
+.jumpButton_e8b59c {
+    background-color: var(--themeColor1);
+    background-image: linear-gradient(to bottom right, var(--themeColor1), var(--themeColor2))
+}
+
+.messageContainer__95796 {
+    background-color: var(--backgroundColor)
+}
+
+.channelHeader__35a7e {
+    background-color: var(--backgroundColor);
+    border-radius: 8px;
+    padding: 12px 16px
+}
+
+.secondary__45d4f,
+.tertiary_ad6d80 {
+    background-color: var(--backgroundColor)
+}
+
+.contentWrapper_58b0l2,
+.inspector-sdLnLS,
+.wrapper_kSdzCr,
+.wrapper_dc0b29 {
+    background-color: var(--backgroundColor)
+}
+
+.categoryItemDefaultCategorySelected_ufks4w,
+.categoryItemDefaultCategorySelected_ufks4w:hover,
+.emojiItem_6OcK5D.emojiItemSelected_6OcK5D,
+.navButtonActive_58b0l2 {
+    background-color: var(--themeColor1);
+    background-image: linear-gradient(to bottom right, var(--themeColor1), var(--themeColor2))
+}
+
+.categoryItemDefaultCategory_ufks4w:hover {
+    background-color: var(--backgroundColor)
+}
+
+.bd-modal-wrapper .bd-modal-body,
+.bd-modal-wrapper .bd-modal-inner {
+    background-color: var(--backgroundColor);
+    border: none
+}
+
+.bd-modal-wrapper .header {
+    background-color: var(--backgroundColor)
+}
+
+.wrapper_d4fa29 {
+    color: var(--themeColor1);
+    box-shadow: inset 0 0 0 1000000px var(--backgroundColor);
+    border-radius: 8px !important
+}
+
+.wrapper_d4fa29:hover {
+    color: var(--themeColor2) !important
+}
+
+.backgroundFlash_SY_P2T .wrapper_d4fa29 {
+    box-shadow: none
+}
+
+.autocomplete_CAMiwx {
+    background-color: var(--backgroundColor) !important
+}
+
+.selectorSelected-1_M1WV {
+    background-color: var(--backgroundColor) !important;
+    box-shadow: inset 0 0 0 1000000px rgba(0, 0, 0, .35)
+}
+
+.description-11DmNu,
+.descriptionUsername-J_75O8 {
+    color: #e6e6e6 !important
+}
+
+.mentioned_SY_P2T {
+    background-color: transparent
+}
+
+.message_SY_P2T.mentioned_SY_P2T.selected_SY_P2T,
+.mouse-mode.full-motion .mentioned_SY_P2T:hover {
+    background-color: transparent
+}
+
+.mentioned_SY_P2T::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--themeColor1);
+    background-image: linear-gradient(to bottom right, var(--themeColor1), var(--themeColor2));
+    z-index: -1;
+    opacity: .15
+}
+
+.mentioned_SY_P2T:before {
+    background-color: var(--themeColor1);
+    background-image: linear-gradient(to right, var(--themeColor1), var(--themeColor2))
+}
+
+.botTagInvert_feVUtO,
+.botTagRegular_feVUtO {
+    background-color: var(--themeColor1);
+    border-radius: 50px !important;
+    color: #fff
+}
+
+.tabBar_zrUwGA .item_zrUwGA[style*="rgb(67, 181, 129)"] {
+    background-color: var(--themeColor1);
+    background-image: linear-gradient(to right, var(--themeColor1), var(--themeColor2));
+    color: #fff !important
+}
+
+.peopleListItem_y75PxA {
+    border-top: 1px solid rgba(0, 0, 0, .15)
+}
+
+.peopleListItem_y75PxA.active_y75PxA,
+.peopleListItem_y75PxA:hover {
+    background: var(--backgroundColor)
+}
+
+.actionButton_5GqXgh {
+    background-color: var(--backgroundColor)
+}
+
+.peopleListItem_y75PxA.active_y75PxA .actionButton_5GqXgh.highlight_5GqXgh,
+.peopleListItem_y75PxA:hover .actionButton_5GqXgh.highlight_5GqXgh {
+    background-color: var(--backgroundColor);
+    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .05)
+}
+
+.popout_c6d10c,
+.wrapper_o3hXTo {
+    background-color: var(--backgroundColor) !important
+}
+
+.akaBadge_AAMT29,
+.enabled-1t_Gxm:hover,
+.memberListItem-31QoHj:not(.popoutDisabled-2RK7MF):hover,
+.side_6zZYhF .themed-2-lozF.item_6zZYhF:hover,
+.topPill-3DJJNV .themed-2-lozF.item_6zZYhF:hover,
+.wrapper_o3hXTo:hover {
+    background-color: var(--backgroundColor) !important;
+    box-shadow: inset 0 0 0 1000000px var(--backgroundColor)
+}
+
+.separator_o3hXTo {
+    background-color: var(--backgroundColor) !important
+}
+
+.inset_ERB-Vv {
+    background-color: var(--backgroundColor) !important
+}
+
+.defaultIndicator_LAvacu,
+.rowWrapperActive_-JvGQh {
+    background-color: var(--backgroundColor) !important
+}
+
+.installSize-3az1nt {
+    background-color: rgba(0, 0, 0, .25) !important
+}
+
+.installationPath_LAvacu {
+    box-shadow: 0 1px 0 0 rgba(0, 0, 0, .15) !important
+}
+
+.rowBody_LAvacu {
+    color: #e6e6e6 !important
+}
+
+.background_bFFeGy {
+    stroke: var(--backgroundColor) !important
+}
+
+.foreground_bFFeGy {
+    stroke: var(--themeColor1) !important
+}
+
+.quickswitcher_a1DYes {
+    background-color: var(--backgroundColor);
+    border: 1px solid var(--backgroundColor);
+    box-shadow: none
+}
+
+.input_a1DYes {
+    background-color: var(--backgroundColor) !important;
+    box-shadow: inset 0 0 0 1000000px rgba(0, 0, 0, .35);
+    border: 1px solid var(--backgroundColor);
+    transition: border-color .2s ease
+}
+
+.input_a1DYes:focus {
+    border-color: var(--themeColor1)
+}
+
+.scroller_a1DYes {
+    background-color: var(--backgroundColor)
+}
+
+.resultFocused-3aIoYe {
+    background: var(--backgroundColor) !important;
+    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .05)
+}
+
+.scrollerOuter-3FLELE {
+    margin-right: -6px
+}
+
+.keyboardShortcutsModal_jCEr5v {
+    background-color: var(--backgroundColor) !important
+}
+
+.keybindShortcut-3zF1P9 span {
+    background-color: var(--themeColor1);
+    background-image: linear-gradient(to right, var(--themeColor1), var(--themeColor2));
+    border: 1px solid var(--backgroundColor) !important
+}
+
+.ddrArrows_jCEr5v .arrow_jCEr5v:nth-child(1) {
+    filter: hue-rotate(60deg)
+}
+
+.ddrArrows_jCEr5v .arrow_jCEr5v:nth-child(2) {
+    filter: hue-rotate(120deg)
+}
+
+.ddrArrows_jCEr5v .arrow_jCEr5v:nth-child(3) {
+    filter: hue-rotate(180deg)
+}
+
+.ddrArrows_jCEr5v .arrow_jCEr5v:nth-child(4) {
+    filter: hue-rotate(240deg)
+}
+
+.container__55c99,
+.focused__55c99 {
+    background-color: var(--backgroundColor) !important
+}
+
+.option-2KkUJO:after {
+    display: none
+}
+
+.option-2KkUJO.selected-rZcOL- {
+    background-color: var(--backgroundColor) !important;
+    box-shadow: inset 0 0 0 1000000px var(--backgroundColor)
+}
+
+.searchAnswer_tknKcK,
+.searchFilter_tknKcK {
+    background-color: var(--backgroundColor) !important;
+    border-radius: 6px
+}
+
+.elevationBorderHigh_LyjY5_ {
+    box-shadow: none !important
+}
+
+.queryContainer__55c99 {
+    border-bottom-color: var(--backgroundColor) !important
+}
+
+.dim-2Uxgxb span {
+    color: #fff !important
+}
+
+.calendarPicker_7yAVe6 .react-datepicker,
+.calendarPicker_7yAVe6 .react-datepicker__header {
+    background-color: var(--backgroundColor) !important
+}
+
+.calendarPicker_7yAVe6 .react-datepicker__day--disabled,
+.calendarPicker_7yAVe6 .react-datepicker__day--outside-month {
+    background-color: var(--backgroundColor) !important;
+    opacity: .75
+}
+
+.calendarPicker_7yAVe6 .react-datepicker__day {
+    border-color: var(--backgroundColor) !important
+}
+
+.calendarPicker_7yAVe6 .react-datepicker__day.react-datepicker__day--selected:after,
+.calendarPicker_7yAVe6 .react-datepicker__day.react-datepicker__day--selected:hover,
+.calendarPicker_7yAVe6 .react-datepicker__day:hover,
+.datePicker-70cO23 .datePickerHint-17MnA8 .hintValue-1x-flY {
+    background-color: var(--themeColor1);
+    background-image: linear-gradient(to right, var(--themeColor1), var(--themeColor2))
+}
+
+.searchResultsWrap_QHVbp3 {
+    background-color: transparent
+}
+
+.searchHeader-1EzJGH {
+    box-shadow: none;
+    background-color: rgba(0, 0, 0, .15)
+}
+
+.tab-EiCZG6.selected-3gXBLQ {
+    border-bottom-color: var(--themeColor1);
+    color: var(--themeColor1)
+}
+
+.searchResultsWrap_QHVbp3 div[role=group] .channelSeparator-dTqJ4K:before {
+    content: none
+}
+
+.searchResultsWrap_QHVbp3 div[role=group] .channelName-wvgELL {
+    background-color: rgba(0, 0, 0, .05);
+    padding: 8px
+}
+
+.searchResult-2N9RV4::after,
+.searchResult-2N9RV4::before {
+    content: none
+}
+
+.searchResultMessage-30QnSN.hit-1CXhXT {
+    background-color: var(--backgroundColor);
+    box-shadow: inset 0 0 0 100000px rgba(255, 255, 255, .05);
+    border: none
+}
+
+.jumpButton-1ol35X {
+    background-color: var(--themeColor2);
+    color: #fff
+}
+
+.searchResult-2N9RV4.expanded-ovgtuV {
+    background-color: var(--backgroundColor);
+    box-shadow: inset 0 0 0 100000px rgba(255, 255, 255, .05);
+    border: none
+}
+
+.expanded-ovgtuV .searchResultMessage-30QnSN.hit-1CXhXT {
+    background-color: var(--backgroundColor);
+    box-shadow: inset 0 0 0 100000px rgba(255, 255, 255, .05);
+    border: none
+}
+
+.categoryFadeBlurple-1HuV1x {
+    background-color: var(--themeColor1);
+    background: linear-gradient(to right, var(--themeColor1), var(--themeColor2)) !important
+}
+
+.focused-q9B2e4:after,
+.result-3OpoO7:hover:after {
+    box-shadow: inset 0 0 0 2px var(--themeColor1), inset 0 0 0 3px var(--backgroundColor) !important
+}
+
+.perksModal-fSYqOq {
+    background: 0 0 !important
+}
+
+.barBackground-unEPDT,
+.ctaBar-2UsjF2,
+.perk-2WeBWW {
+    background-color: var(--backgroundColor) !important
+}
+
+.tierMarkerBackground-G8FoN4 {
+    background-color: var(--backgroundColor) !important
+}
+
+.tierMarkerInProgress-2Tdxjz {
+    background-color: var(--backgroundColor) !important;
+    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .05)
+}
+
+.tierMarkerLabelText-1wk8KK:not(.isAccomplished-2NcqRT):hover {
+    background-color: var(--backgroundColor)
+}
+
+.originalPrice-3YTVmi {
+    color: #000
+}
+
+.tierHeaderLocked-1s2JJz {
+    background-color: var(--backgroundColor) !important;
+    box-shadow: inset 0 0 0 1000000px var(--backgroundColor)
+}
+
+.tierBody-16Chc9 {
+    background-color: var(--backgroundColor) !important
+}
+
+.existingSlotNotice-1KvWSb,
+.upsellFooter-6EgwMe {
+    background-color: var(--backgroundColor) !important;
+    box-shadow: inset 0 0 0 1000000px var(--backgroundColor)
+}

@@ -5,18 +5,18 @@
 
 Make sure you have [Vencord](https://vencord.dev/) installed.
 
-### Installation Steps
+1. Open **Discord Settings → Vencord → Themes → Edit QuickCSS**.
+2. Paste the following line into QuickCSS.
 
-1. **Open** the StarryNight CSS file on GitHub.
-2. **Click Raw** and copy all the code using `Ctrl + A` and `Ctrl + C`.
-3. **Open Discord Settings**.
-4. **Go to Vencord Settings → Themes**.
-5. **Click Edit QuickCSS**.
-6. **Paste the code** using `Ctrl + V`.
-7. **Save** the changes if needed.
+```css
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/StarryNight.theme.css");
+```
 
- Enjoy your new StarryNight theme!
+3. Save your changes if needed.
 
+The main file loads the styles from the `starrynight-parts` folder automatically.
+
+Enjoy your new StarryNight theme!
 
 ## 2. Themes
 

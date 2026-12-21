@@ -4,7 +4,8 @@
  * @version 1
  * @description Ciel nocturne bleu profond (degrade noir -> #142b44), etoiles naturelles sans repetition et 6 etoiles filantes diagonales fluides (base Neutron Nova).
  * @author Cyskaa
- * @website https://betterdiscord.app
+ * @source https://github.com/xcruxiex/themes
+ * @website https://betterdiscord.app/theme/Neutron
  */
 /*
  $$$$$$\ $$$$$$$$\  $$$$$$\  $$$$$$$\  $$$$$$$\ $$\     $$\       $$\   $$\ $$$$$$\  $$$$$$\  $$\   $$\ $$$$$$$$\
@@ -16,11 +17,19 @@ $$\   $$ |  $$ |   $$ |  $$ |$$ |  $$ |$$ |  $$ |    $$ |         $$ |\$$$ |  $$
 \$$$$$$  |  $$ |   $$ |  $$ |$$ |  $$ |$$ |  $$ |    $$ |         $$ | \$$ |$$$$$$\ \$$$$$$  |$$ |  $$ |   $$ |
  \______/   \__|   \__|  \__|\__|  \__|\__|  \__|    \__|         \__|  \__|\______| \______/ \__|  \__|   \__|
 */
-@import url("https://xcruxiex.github.io/themes/themes-cores/neutron.css");
-@import url("https://xcruxiex.github.io/themes/core/badges.css");
-@import url("https://xcruxiex.github.io/themes/core/custom-font.css");
-@import url("https://xcruxiex.github.io/themes/core/hljs.css");
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/core/starrynight-font.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/01-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/02-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/03-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/04-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/05-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/06-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/07-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/08-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/09-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/10-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/11-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/12-styles.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@main/starrynight-parts/13-styles.css");
 
 /* Compatibilité des surfaces Discord récentes */
 #app-mount :is([class^="sidebarList_"], [class^="privateChannels_"],
