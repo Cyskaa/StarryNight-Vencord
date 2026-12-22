@@ -1,7 +1,7 @@
 /**
  * @name StarryNight
  * @author Cyskaa
- * @version 1.0.2
+ * @version 1.0.3
  * @description A customizable Discord theme featuring a starry night sky and animated shooting stars.
  * @source https://github.com/Cyskaa/StarryNight-Vencord
  * @updateUrl https://raw.githubusercontent.com/Cyskaa/StarryNight-Vencord/main/StarryNight.theme.css
@@ -303,16 +303,28 @@ body::after         { top: 22%; left: 103%; width: 225px; animation: nightfallMe
 }
 
 #app-mount :is(
-  [class^="callContainer_"], [class^="videoGridWrapper_"], [class^="videoGrid_"]
+  [class*="callContainer_"], [class*="videoGrid"], [class*="videoWrapper"],
+  [class*="videoFrame"], [class*="stream" i], [class*="screenShare" i],
+  [class*="focus" i]
+):has(video),
+#app-mount :is(
+  [class*="callContainer_"], [class*="videoGrid"], [class*="videoWrapper"],
+  [class*="videoFrame"], [class*="stream" i], [class*="screenShare" i],
+  [class*="focus" i]
+) :is(div, section):has(video),
+:fullscreen :is(div, section):has(video) {
+  background: transparent !important;
+}
+
+#app-mount :is(
+  [class*="callContainer_"], [class*="videoGrid"], [class*="videoWrapper"],
+  [class*="stream" i], [class*="screenShare" i], [class*="focus" i]
 ) video,
-#app-mount :is(
-  [class^="callContainer_"], [class^="videoGridWrapper_"], [class^="videoGrid_"]
-) video:fullscreen::backdrop,
-#app-mount :is(
-  [class^="callContainer_"], [class^="videoGridWrapper_"], [class^="videoGrid_"]
-):fullscreen::backdrop {
+:fullscreen,
+:fullscreen::backdrop,
+:fullscreen video {
   background-color: var(--sky100, #142b44) !important;
-  background-image: var(--starryNightShareSky) !important;
+  background-image: var(--starryNightShareSky, linear-gradient(180deg, #000, #142b44)) !important;
   background-position: var(--backgroundPosition, center), 0 0 !important;
   background-size: var(--backgroundSize, cover), 100% 100% !important;
   background-repeat: no-repeat !important;
