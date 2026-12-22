@@ -50,7 +50,7 @@
 .selected_J1Adu_ .childContainer_J1Adu_,.clickable_J1Adu_:hover .childContainer_J1Adu_{ background-color: transparent; }
 .selected_J1Adu_ .childContainer_J1Adu_,.clickable_J1Adu_:hover .childContainer_J1Adu_{background-color: transparent;}
 .visual-refresh .bg_Fd0FEH{background: var(--backgroundImage); background-repeat: var(--backgroundRepeat);
-    background-size: var(--backgroundSize); background-image: var(--backgroundImage); opacity: var(--backgroundOpacity); filter: blur(var(--backgroundBlur)); }
+    background-size: var(--backgroundSize); background-image: var(--backgroundImage); opacity: var(--backgroundOpacity); filter: var(--backgroundFilter, none); }
 .visual-refresh .chatContent_z_gUBg{background: transparent;}
 .visual-refresh .container_UPjGEs{background: transparent;} 
 .visual-refresh .channelAttachmentArea_iH8bsl{background-color: transparent;margin: none;}
@@ -353,3 +353,4 @@
   content: "Bruh Cult"; background-color: rgb(29, 87, 233); color: white; animation: scaleIn .2s linear 1; } 
 .avatar_2i8Bfm[src*="265400036509220866"] ~ h3 > .headerText_2i8Bfm > .username_2i8Bfm:not(.usernameGradient_HG2xvK)::after { content: "";
   background-image: url('https://media.discordapp.net/attachments/512011694310948877/829859789538197524/yentThonkThinkSpin.gif'); }
+

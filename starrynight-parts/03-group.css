@@ -94,7 +94,7 @@
 .menu_M3qk4j {border-color: var(--backgroundColor);}
 .menu_M3qk4j::before { content: ''; position: absolute;
   height:100%; width:100%;
-  backdrop-filter: blur(4px); border-radius: 8px; }
+  backdrop-filter: blur(2px); border-radius: 8px; }
 .colorDefault_M3qk4j.focused_M3qk4j{background: rgba(1,1,1,0.5);}
  .list_6_wQXw { background-color: var(--backgroundColor); } 
 .header_c0tu5x { background-color: var(--backgroundColor); } 
@@ -466,3 +466,4 @@
 .modalHeader__52f07 {
     background-color: var(--backgroundColor); } 
 .scroller__35455 { background-color: var(--backgroundColor); }
+

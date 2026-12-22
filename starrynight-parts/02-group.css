@@ -201,7 +201,7 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
 .item-3eFBNF:focus,
 .item-3eFBNF:focus-within,
 .item-3eFBNF:hover { background-color: var(--backgroundColor);
-    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .02) !important;
+    box-shadow: inset 0 0 0 100vmax rgba(255, 255, 255, .02) !important;
     border-radius: 50px } 
 .detailsBlock-FoDTGA,
 .table-17_dGF { background-color: var(--backgroundColor) } 
@@ -262,7 +262,7 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
     border-color: var(--themeColor1) !important } 
 .attachPopoutRow__7bbf5:hover {
     background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px var(--backgroundColor) } 
+    box-shadow: inset 0 0 0 100vmax var(--backgroundColor) } 
 .itemBase-tz5SeC.brand-3igrJY { color: var(--interactive-normal) !important } 
 .itemBase-tz5SeC.brand-3igrJY:hover { color: #fff !important } 
 .container__2692d,
@@ -300,13 +300,13 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
     background-color: var(--backgroundColor); border: none } 
 .bd-modal-wrapper .header { background-color: var(--backgroundColor) } 
 .wrapper_d4fa29 { color: var(--themeColor1);
-    box-shadow: inset 0 0 0 1000000px var(--backgroundColor);
+    box-shadow: inset 0 0 0 100vmax var(--backgroundColor);
     border-radius: 8px !important } 
 .wrapper_d4fa29:hover { color: var(--themeColor2) !important } 
 .backgroundFlash_SY_P2T .wrapper_d4fa29 { box-shadow: none } 
 .autocomplete_CAMiwx { background-color: var(--backgroundColor) !important } 
 .selectorSelected-1_M1WV { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px rgba(0, 0, 0, .35) } 
+    box-shadow: inset 0 0 0 100vmax rgba(0, 0, 0, .35) } 
 .description-11DmNu,
 .descriptionUsername-J_75O8 { color: #e6e6e6 !important } 
 .mentioned_SY_P2T { background-color: transparent } 
@@ -334,7 +334,7 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
 .peopleListItem_y75PxA.active_y75PxA .actionButton_5GqXgh.highlight_5GqXgh,
 .peopleListItem_y75PxA:hover .actionButton_5GqXgh.highlight_5GqXgh {
     background-color: var(--backgroundColor);
-    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .05) } 
+    box-shadow: inset 0 0 0 100vmax rgba(255, 255, 255, .05) } 
 .popout_c6d10c,
 .wrapper_o3hXTo { background-color: var(--backgroundColor) !important } 
 .akaBadge_AAMT29,
@@ -343,7 +343,7 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
 .side_6zZYhF .themed-2-lozF.item_6zZYhF:hover,
 .topPill-3DJJNV .themed-2-lozF.item_6zZYhF:hover,
 .wrapper_o3hXTo:hover { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px var(--backgroundColor) } 
+    box-shadow: inset 0 0 0 100vmax var(--backgroundColor) } 
 .separator_o3hXTo { background-color: var(--backgroundColor) !important } 
 .inset_ERB-Vv { background-color: var(--backgroundColor) !important } 
 .defaultIndicator_LAvacu,
@@ -356,12 +356,12 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
 .quickswitcher_a1DYes { background-color: var(--backgroundColor);
     border: 1px solid var(--backgroundColor); box-shadow: none } 
 .input_a1DYes { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px rgba(0, 0, 0, .35);
+    box-shadow: inset 0 0 0 100vmax rgba(0, 0, 0, .35);
     border: 1px solid var(--backgroundColor); transition: border-color .2s ease } 
 .input_a1DYes:focus { border-color: var(--themeColor1) } 
 .scroller_a1DYes { background-color: var(--backgroundColor) } 
 .resultFocused-3aIoYe { background: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .05) } 
+    box-shadow: inset 0 0 0 100vmax rgba(255, 255, 255, .05) } 
 .scrollerOuter-3FLELE { margin-right: -6px } 
 .keyboardShortcutsModal_jCEr5v {
     background-color: var(--backgroundColor) !important } 
@@ -377,7 +377,7 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
 .option-2KkUJO:after { display: none } 
 .option-2KkUJO.selected-rZcOL- {
     background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px var(--backgroundColor) } 
+    box-shadow: inset 0 0 0 100vmax var(--backgroundColor) } 
 .searchAnswer_tknKcK,
 .searchFilter_tknKcK { background-color: var(--backgroundColor) !important;
     border-radius: 6px } 
@@ -432,25 +432,25 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
     background-color: var(--backgroundColor) !important } 
 .tierMarkerInProgress-2Tdxjz {
     background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .05) } 
+    box-shadow: inset 0 0 0 100vmax rgba(255, 255, 255, .05) } 
 .tierMarkerLabelText-1wk8KK:not(.isAccomplished-2NcqRT):hover {
     background-color: var(--backgroundColor) } 
 .originalPrice-3YTVmi { color: #000 } 
 .tierHeaderLocked-1s2JJz { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px var(--backgroundColor) } 
+    box-shadow: inset 0 0 0 100vmax var(--backgroundColor) } 
 .tierBody-16Chc9 { background-color: var(--backgroundColor) !important } 
 .existingSlotNotice-1KvWSb,
 .upsellFooter-6EgwMe { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px var(--backgroundColor) } 
+    box-shadow: inset 0 0 0 100vmax var(--backgroundColor) } 
 .icon_bb7288.disabled_f8a046,
 .icon_bb7288.disabled_f8a046:hover,
 .iconWrapper__0d13e { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px var(--backgroundColor) } 
+    box-shadow: inset 0 0 0 100vmax var(--backgroundColor) } 
 .icon_bb7288:hover,
 .tierInProgress_dm1lsC { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .05) } 
+    box-shadow: inset 0 0 0 100vmax rgba(255, 255, 255, .05) } 
 .tierHeaderLocked-1a2opw { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px rgba(0, 0, 0, .4) } 
+    box-shadow: inset 0 0 0 100vmax rgba(0, 0, 0, .4) } 
 .tierBody-x9kBBp { background-color: var(--backgroundColor) !important } 
 .background_dm1lsC { color: var(--backgroundColor) !important } 
 .ctaSection-3LqbxQ,
@@ -458,18 +458,19 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
 .channelsWrapper-51IUFR,
 .rolesWrapper-1LLZrU,
 .usagePill-P-Cmcv { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px var(--backgroundColor) } 
+    box-shadow: inset 0 0 0 100vmax var(--backgroundColor) } 
 .iconContainer-GFfNaA svg circle { fill: var(--themeColor1) } 
 .spoilerText-27bIiA { padding: 2px 5px } 
 .spoilerText-27bIiA.hidden-3B-Rum {
     background-color: var(--backgroundColor) !important } 
 .spoilerText-27bIiA { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .05) } 
+    box-shadow: inset 0 0 0 100vmax rgba(255, 255, 255, .05) } 
 .footer-1hTRRZ,
 .scroller_ed5743 { background-color: var(--backgroundColor) !important } 
 .inviteRow-3vmB7i:hover { background-color: var(--backgroundColor) !important;
-    box-shadow: inset 0 0 0 1000000px rgba(255, 255, 255, .05) } 
+    box-shadow: inset 0 0 0 100vmax rgba(255, 255, 255, .05) } 
 .blockquoteDivider_ku1OHH { background-color: var(--themeColor1) } 
 .blockquoteContainer_ku1OHH blockquote {
     background-color: rgba(0, 0, 0, .25); border-radius: 4px } 
 .toolbar_hPmUPu { background-color: var(--backgroundColor) !important }
+
