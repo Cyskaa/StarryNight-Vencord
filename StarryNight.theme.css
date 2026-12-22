@@ -1,7 +1,7 @@
 /**
  * @name StarryNight
  * @author Cyskaa
- * @version 1.0.1
+ * @version 1.0.2
  * @description A customizable Discord theme featuring a starry night sky and animated shooting stars.
  * @source https://github.com/Cyskaa/StarryNight-Vencord
  * @updateUrl https://raw.githubusercontent.com/Cyskaa/StarryNight-Vencord/main/StarryNight.theme.css
@@ -296,9 +296,12 @@ body::after         { top: 22%; left: 103%; width: 225px; animation: nightfallMe
 ),
 #app-mount :is(
   [class^="callContainer_"], [class^="videoGridWrapper_"], [class^="videoGrid_"]
-) :is([class^="videoWrapper_"], [class^="videoFrame_"], [class^="tile_"]):has(video),
+) :is([class^="videoWrapper_"], [class^="videoFrame_"], [class^="tile_"]),
 [class^="popout_"]:has([class^="callContainer_"]),
-#app-mount [class^="popout_"]:has([class^="callContainer_"]),
+#app-mount [class^="popout_"]:has([class^="callContainer_"]) {
+  background: transparent !important;
+}
+
 #app-mount :is(
   [class^="callContainer_"], [class^="videoGridWrapper_"], [class^="videoGrid_"]
 ) video,
