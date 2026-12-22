@@ -9,7 +9,7 @@ Make sure you have [Vencord](https://vencord.dev/) installed.
 2. Paste the following line into QuickCSS.
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@8f7f9f4c222cde58be9ed3c258952a3d18717f56/StarryNight.theme.css");
+@import url("https://cdn.jsdelivr.net/gh/Cyskaa/StarryNight-Vencord@04ee7a5af60131376efd4d2da323798db5195b90/StarryNight.theme.css");
 ```
 
 3. Save your changes if needed.
