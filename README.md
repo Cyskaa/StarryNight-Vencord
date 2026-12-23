@@ -20,4 +20,5 @@ Enjoy your new StarryNight theme!
 
 ## 2. Themes
 
-<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/f7b1e8bc-da83-4625-8402-024d709630df" />
+<img width="1919" height="1033" alt="image" src="https://github.com/user-attachments/assets/6b924e9a-eb37-4f85-8990-7e970d8de11c" />
+
